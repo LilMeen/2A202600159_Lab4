@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBuddy LangGraph Demo</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="left-rail">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <div>
+          <h1>TravelBuddy</h1>
+          <p>AI Travel Agent</p>
+        </div>
+      </div>
+      <button class="new-chat-btn" type="button">+ New chat</button>
+      <div class="left-meta">
+        <p>Mode: LangGraph tracing</p>
+        <p>Model: GPT-4.1-mini</p>
+      </div>
+    </aside>
+
+    <main class="chat-panel">
+      <header class="chat-header">
+        <h2>Trip Planning Assistant</h2>
+        <span class="status-pill">Online</span>
+      </header>
+
+      <section id="chatBox" class="chat-box"></section>
+
+      <form id="chatForm" class="composer">
+        <input id="chatInput" placeholder="Nhấn Enter để gửi..." autocomplete="off" />
+        <button type="submit">Gửi</button>
+      </form>
+    </main>
+
+    <aside class="trace-panel">
+      <header class="trace-header">
+        <h3>Theo dõi thực thi</h3>
+        <p id="intentText">Intent: (chưa có)</p>
+      </header>
+
+      <div id="graph" class="graph"></div>
+
+      <section class="trace-block">
+        <h4>Hàm đã gọi</h4>
+        <ul id="functionsList" class="tag-list"></ul>
+      </section>
+
+      <section class="trace-block">
+        <h4>Sự kiện</h4>
+        <ul id="traceList" class="trace-list"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
